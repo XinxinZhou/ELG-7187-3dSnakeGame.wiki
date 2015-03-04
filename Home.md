@@ -8,6 +8,30 @@ Users can control the snake through the keys “w, s, a, d”, and control the c
 ## Development Environment
 Our project is implemented on Processing 2.1.1 and Maya. Both Processing 2.1.1 and Maya can be freely downloaded from the official website. Processing can be directly used after decompressing. Maya needs installation.
 
+
+### Results of the Program
+If I do not import the analyzing methods from assignment 1, which means there is no function of importing the models built outside the program. I am still able to implement the game. However, shown as Figure 1, it is not so vivid.
+
+![](http://c1.staticflickr.com/9/8624/16716914172_69a4983764_z.jpg)
+ 
+                                 Figure 1. The version without importing the models
+
+Thus, I imported the.obj analytic methods from assignment 1 and imported the models in .obj files. The result is shown as Figure 2.
+
+ ![](http://c1.staticflickr.com/9/8608/16531862009_9cd7e108a2_c.jpg)
+
+a)	Starting scene
+ 
+![](http://c1.staticflickr.com/9/8646/16717984335_ec62bcf2f2_c.jpg)
+
+b)	Running scene
+
+ ![](http://c1.staticflickr.com/9/8621/16716913902_0bcd6de082_c.jpg)
+
+c)	Change the viewing angle of the 3D scene
+
+Figure 2. Different scenes of the game
+
 ## Contribution
 In our project, I do all the coding work of the game and do some small work on the model, like do some adjustment to make the model suitable in the program.
 
@@ -91,29 +115,6 @@ Also, there are some important methods defined in our program, setup(), draw(), 
 * void checkEnd() {
 * if the snake head collides with the snake body, or the snake head collides the edge of the map, return the status of game over.
 * }
-
-### Results of the Program
-If I do not import the analyzing methods from assignment 1, which means there is no function of importing the models built outside the program. I am still able to implement the game. However, shown as Figure 1, it is not so vivid.
-
-![](http://c1.staticflickr.com/9/8624/16716914172_69a4983764_z.jpg)
- 
-                                 Figure 1. The version without importing the models
-
-Thus, I imported the.obj analytic methods from assignment 1 and imported the models in .obj files. The result is shown as Figure 2.
-
- ![](http://c1.staticflickr.com/9/8608/16531862009_9cd7e108a2_c.jpg)
-
-a)	Starting scene
- 
-![](http://c1.staticflickr.com/9/8646/16717984335_ec62bcf2f2_c.jpg)
-
-b)	Running scene
-
- ![](http://c1.staticflickr.com/9/8621/16716913902_0bcd6de082_c.jpg)
-
-c)	Change the viewing angle of the 3D scene
-
-Figure 2. Different scenes of the game
 
 ### Lesson Learned
 I have learnt a great deal about JAVA, openGL, Processing and Maya modeling in this project. I have learnt how to design the classes, methods, and using the architecture of Processing. I mainly consulted the references on the official website of Processing. Processing has a strong library of openGL, some integrated algorithm like distance calculation and an easier JAVA class structure (different from traditional JAVA structure), which makes it easier to implement a common 3D game.
