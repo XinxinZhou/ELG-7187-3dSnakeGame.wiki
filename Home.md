@@ -14,23 +14,23 @@ If I do not import the analyzing methods from assignment 1, which means there is
 
 ![](http://c1.staticflickr.com/9/8624/16716914172_69a4983764_z.jpg)
  
-                                 Figure 1. The version without importing the models
+                 Figure 1. The version without importing the models
 
 Thus, I imported the.obj analytic methods from assignment 1 and imported the models in .obj files. The result is shown as Figure 2.
 
  ![](http://c1.staticflickr.com/9/8608/16531862009_9cd7e108a2_c.jpg)
 
-a)	Starting scene
+                 a)	Starting scene
  
 ![](http://c1.staticflickr.com/9/8646/16717984335_ec62bcf2f2_c.jpg)
 
-b)	Running scene
+                 b)	Running scene
 
  ![](http://c1.staticflickr.com/9/8621/16716913902_0bcd6de082_c.jpg)
 
-c)	Change the viewing angle of the 3D scene
+                 c)	Change the viewing angle of the 3D scene
 
-Figure 2. Different scenes of the game
+                 Figure 2. Different scenes of the game
 
 ## Contribution
 In our project, I do all the coding work of the game and do some small work on the model, like do some adjustment to make the model suitable in the program.
